@@ -2,6 +2,7 @@ local options = {
   formatters_by_ft = {
     lua = { "stylua" },
     go = { "gofmt" },
+    rust = { "rustfmt" },
     c = { "clang_format" },
     cpp = { "clang_format" },
     json = { "prettier" },
